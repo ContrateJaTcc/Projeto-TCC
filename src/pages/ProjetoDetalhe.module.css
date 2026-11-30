@@ -680,3 +680,28 @@
 .seloReputacao svg {
     color: var(--color-sucesso);
 }
+
+/* Botão principal no padrão do site (era amarelo vivo com letra preta) */
+.botaoCandidatura {
+  background: var(--color-accent);
+  color: var(--color-tinta);
+  border: 2px solid var(--color-accent);
+  font-size: 1rem;
+}
+
+.botaoCandidatura:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+}
+
+/* Estado da candidatura (enviada, aceita, recusada) e "Cancelar candidatura": secundário */
+.candidaturaEnviada {
+  background: var(--color-surface);
+  color: var(--color-titulo);
+  border: 2px solid var(--color-borda-pixel);
+}
+
+.candidaturaEnviada:hover:not(:disabled) {
+  border-color: var(--color-accent);
+  opacity: 1;
+}
