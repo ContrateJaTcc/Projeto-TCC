@@ -665,27 +665,3 @@
         gap: 0.3rem;
     }
 }
-
-/* Padrão moderno dos botões: links do topo e selo do papel com letra comum e cantos arredondados */
-.menu {
-    border-radius: 10px;
-}
-
-.menu a,
-.papel {
-    font-family: var(--font-sans);
-    letter-spacing: normal;
-    border-radius: var(--botao-raio);
-}
-
-.menu a.ativo,
-.menu a:hover {
-    box-shadow: none !important;
-}
-
-.sair {
-    font-family: var(--font-sans);
-    letter-spacing: normal;
-    border-radius: var(--botao-raio) !important;
-    box-shadow: none !important;
-}

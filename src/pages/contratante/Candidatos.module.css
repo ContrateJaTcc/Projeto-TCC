@@ -338,10 +338,3 @@
         flex: 1 1 auto;
     }
 }
-
-/* Recusar: secundário com borda (era um retângulo escuro sem contorno) */
-.recusar {
-    background: var(--color-surface);
-    color: var(--color-titulo);
-    border: 2px solid var(--color-borda-pixel);
-}

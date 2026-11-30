@@ -466,38 +466,3 @@
         flex-shrink: 0;
     }
 }
-
-/* Chave no padrão moderno: bolinha redonda e deslizando suave */
-.chave {
-    border-width: 2px;
-}
-
-.bolinha {
-    top: 4px;
-    left: 4px;
-    border-radius: 50%;
-    transition: transform var(--dur-media) var(--ease-out), background-color var(--dur-media) var(--ease-out);
-}
-
-/* Padrão moderno dos botões: seletor de opções arredondado (sem moldura quadrada nem divisórias) */
-.temas {
-    gap: 3px;
-    padding: 3px;
-    border-width: 2px;
-    border-radius: 10px;
-    box-shadow: none;
-}
-
-.temas button {
-    font-family: var(--font-sans);
-    border-radius: 7px !important;
-}
-
-.temas button + button {
-    border-left: none;
-}
-
-.indice a {
-    border-radius: var(--botao-raio);
-    font-family: var(--font-sans);
-}
