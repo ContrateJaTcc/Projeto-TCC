@@ -311,39 +311,3 @@
     flex: 1 1 auto;
   }
 }
-
-/*
- * Botões do rodapé do formulário (não tinham cor e pegavam o cinza do navegador):
- * enviar = principal, os outros = secundário.
- */
-.acoes button {
-  min-height: 44px;
-  font-weight: 700;
-  border: 2px solid var(--color-borda-pixel);
-  background: var(--color-surface);
-  color: var(--color-titulo);
-}
-
-.acoes button:hover:not(:disabled) {
-  border-color: var(--color-accent);
-}
-
-/* Cancelar/Voltar: secundário com a letra mais apagada (fica sobre o cenário, então precisa de fundo) */
-.acoes button:first-child:not([type='submit']) {
-  color: var(--color-text-soft);
-}
-
-.acoes button:first-child:not([type='submit']):hover:not(:disabled) {
-  color: var(--color-titulo);
-}
-
-.acoes button[type='submit'] {
-  background: var(--color-accent);
-  border-color: var(--color-accent);
-  color: var(--color-tinta);
-}
-
-.acoes button[type='submit']:hover:not(:disabled) {
-  background: var(--color-accent-hover);
-  border-color: var(--color-accent-hover);
-}

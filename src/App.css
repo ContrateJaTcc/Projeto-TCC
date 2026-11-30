@@ -89,35 +89,9 @@ button, input, textarea, select {
 }
 
 button {
-    font-family: var(--font-sans);
+    font-family: var(--font-display);
     font-weight: 600;
-}
-
-/*
- * Botões: um padrão só no site inteiro — letra comum (Inter), cantos arredondados e sem a sombra dura
- * de pixel. Vale também para links com cara de botão (classes .botao* e .btn*). O !important está aqui
- * de propósito: passa por cima dos estilos antigos de cada tela, que misturavam letra pixelada,
- * formato redondo e quadrado e sombras diferentes.
- */
-:root {
-    --botao-raio: 8px;
-}
-
-button,
-[role='button'],
-a[class*='_botao'],
-a[class*='_btn'] {
-    font-family: var(--font-sans) !important;
-    letter-spacing: normal !important;
-    text-transform: none;
-    border-radius: var(--botao-raio) !important;
-    box-shadow: none !important;
-    text-shadow: none !important;
-}
-
-/* Chave liga/desliga: trilho em formato de pílula */
-button[role='switch'] {
-    border-radius: 999px !important;
+    letter-spacing: 0.02em;
 }
 
 img {
@@ -128,10 +102,10 @@ a {
     text-decoration: none;
 }
 
-/* Foco: contorno contínuo, visível nos dois temas */
+/* Foco pixelado */
 :focus-visible {
-    outline: 3px solid var(--color-accent);
-    outline-offset: 2px;
+    outline: 3px dashed var(--color-accent);
+    outline-offset: 3px;
 }
 
 /*
@@ -160,10 +134,10 @@ textarea,
         opacity var(--dur-media) var(--ease-out);
 }
 
-/* Clique: o botão afunda de leve */
+/* Clique: botão afunda */
 button:not(:disabled):active,
 a[class]:active {
-    transform: translateY(1px);
+    transform: translate(2px, 2px);
 }
 
 button:disabled {
