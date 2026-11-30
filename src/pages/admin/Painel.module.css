@@ -581,3 +581,46 @@ select.acao {
     border-left: 3px solid var(--color-danger);
     padding-left: 0.5rem;
 }
+
+/*
+ * Celular: os 4 números em grade 2x2 (um embaixo do outro ocupavam quatro telas)
+ * e as abas numa faixa que rola para o lado (quebrando viravam quatro linhas).
+ */
+@media (max-width: 600px) {
+    .numeros {
+        grid-template-columns: 1fr 1fr;
+        gap: 0.6rem;
+    }
+
+    .numero {
+        padding: 0.85rem 0.9rem;
+    }
+
+    .numero strong {
+        font-size: 1.6rem;
+    }
+
+    .numero small {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+
+    .abas {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: thin;
+        max-width: 100%;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .abas button {
+        flex-shrink: 0;
+        min-height: 40px;
+        white-space: nowrap;
+    }
+
+    .barra {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

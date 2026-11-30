@@ -201,3 +201,12 @@
     border-top: 3px solid var(--color-borda-pixel);
     margin-top: 3rem;
 }
+
+/* Celular: links do rodapé com altura para o dedo */
+@media (max-width: 600px) {
+    .coluna a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+    }
+}

@@ -337,3 +337,14 @@ button.caixa:hover:not(:disabled) {
     outline: 3px solid var(--color-accent);
     outline-offset: 1px;
 }
+
+/* Celular: rótulos e datas da linha do tempo legíveis (estavam com 10px e 9px) */
+@media (max-width: 600px) {
+    .rotuloPasso {
+        font-size: 0.84rem;
+    }
+
+    .dataPasso {
+        font-size: 0.78rem;
+    }
+}

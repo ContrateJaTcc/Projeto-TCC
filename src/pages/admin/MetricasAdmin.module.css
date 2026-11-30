@@ -388,3 +388,10 @@
     gap: 0.35rem;
     text-decoration: none;
 }
+
+/* Celular: datas embaixo das barras legíveis */
+@media (max-width: 600px) {
+    .rotuloSemana {
+        font-size: 0.74rem;
+    }
+}

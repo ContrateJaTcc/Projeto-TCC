@@ -66,3 +66,13 @@
     background: #1b1b30;
     border-top: 3px solid var(--color-borda-pixel);
 }
+
+/* Celular: links do rodapé com altura para o dedo */
+@media (max-width: 600px) {
+    .links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        padding: 0 0.35rem;
+    }
+}
