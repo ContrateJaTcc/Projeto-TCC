@@ -442,12 +442,6 @@
 }
 
 @media (max-width: 400px) {
-    .login .btnEnt,
-    .login .btnCad {
-        padding: 4px 6px;
-        font-size: 11px;
-    }
-
     .frebu,
     .conbu {
         padding: 3px 6px;
@@ -467,5 +461,106 @@
     }
     .frebu, .conbu {
         padding: 6px 12px;
+    }
+}
+
+/*
+ * Celular: no topo só a logo, Entrar, Cadastrar e o menu (com alvos do tamanho do dedo).
+ * A escolha "Seja Freelancer / Contratante" e o tema vão para dentro do menu.
+ */
+.menucelPerfil,
+.menucelTema {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .cabe {
+        position: sticky;
+    }
+
+    .perfil,
+    .login > .tema {
+        display: none;
+    }
+
+    .btnEnt,
+    .btnCad {
+        min-height: 40px;
+        padding: 0 14px;
+        font-size: 13px;
+    }
+
+    .hamburguer {
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+    }
+
+    /* Menu: painel na largura toda, logo abaixo do cabeçalho */
+    .menucel {
+        top: 100%;
+        left: 0;
+        right: 0;
+        gap: 0;
+        padding: 0.5rem 1rem 1rem;
+        border-radius: 0;
+        border-width: 0 0 4px;
+        box-shadow: 0 6px 0 0 var(--color-sombra-pixel);
+    }
+
+    .menucel a {
+        display: flex;
+        align-items: center;
+        min-height: 48px;
+        font-size: 16px;
+        border-bottom: 2px solid var(--color-border);
+    }
+
+    .menucelPerfil {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.5rem;
+        padding: 0.5rem 0 0.75rem;
+    }
+
+    .menucelPerfil button {
+        min-height: 44px;
+        font-family: var(--font-display);
+        font-size: 13px;
+        color: var(--color-titulo);
+        background: transparent;
+        border: 2px solid var(--color-borda-pixel);
+        cursor: pointer;
+    }
+
+    .menucelPerfil .menucelAtivo {
+        color: var(--color-tinta);
+        background: var(--color-accent);
+        border-color: var(--color-accent);
+        box-shadow: var(--shadow-sm);
+    }
+
+    .menucelTema {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 56px;
+        color: var(--color-titulo);
+        font-size: 16px;
+    }
+
+    .menucelTema .tema {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@media (max-width: 380px) {
+    .btnEnt {
+        padding: 0 10px;
+    }
+
+    .btnCad {
+        padding: 0 12px;
     }
 }

@@ -107,3 +107,21 @@ for (const largura of [360, 390, 768, 1024]) {
     }
   })
 }
+
+/*
+ * Celular de verdade (isMobile): aqui o navegador alarga a página inteira quando algo passa da tela,
+ * em vez de só cortar. Foi assim que os botões do perfil esticavam a página para 760px sem o teste acima ver.
+ */
+test.describe('Celular de verdade 360px', () => {
+  test.use({ viewport: { width: 360, height: 780 }, isMobile: true, hasTouch: true })
+  for (const [papel, id, caminho, esperar] of PAGINAS) {
+    test(caminho, async ({ page }) => {
+      if (papel) await entrarComo(page, id, papel)
+      await page.goto(caminho)
+      await expect(page.getByText(esperar).first()).toBeAttached()
+      await page.waitForTimeout(400)
+      const largura = await page.evaluate(() => document.documentElement.scrollWidth)
+      expect(largura, `${caminho} ficou com ${largura}px num celular de 360px`).toBeLessThanOrEqual(362)
+    })
+  }
+})

@@ -20,7 +20,7 @@
 }
 
 .nivel small {
-    font-size: 0.45rem;
+    font-size: 0.6rem;
 }
 
 .corpo {
@@ -77,7 +77,7 @@
 }
 
 .compacta .texto {
-    font-size: 0.66rem;
+    font-size: 0.72rem;
     color: rgba(255, 255, 255, 0.75);
 }
 
@@ -88,4 +88,10 @@
 /* No cabeçalho claro o texto da barra vira tinta */
 :global(:root[data-theme='light']) .compacta .texto {
     color: #494d7e;
+}
+
+@media (max-width: 400px) {
+    .compacta .corpo {
+        min-width: 84px;
+    }
 }

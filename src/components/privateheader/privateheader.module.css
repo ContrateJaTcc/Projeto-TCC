@@ -638,3 +638,54 @@
 :global(:root[data-theme='light']) .itemMenuCel {
     color: var(--cabe-tinta);
 }
+
+/* Celular: botão do menu e itens do menu do tamanho do dedo */
+@media (max-width: 1080px) {
+    .hamburguer {
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+    }
+
+    .menucel a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+    }
+}
+
+/* Celulares estreitos (360px): o menu de 44px cabe junto com a barra de XP e os ícones */
+@media (max-width: 400px) {
+    .cabe {
+        padding: 10px 10px;
+        gap: 0.4rem;
+    }
+
+    .direita {
+        gap: 0.3rem;
+    }
+}
+
+/* Padrão moderno dos botões: links do topo e selo do papel com letra comum e cantos arredondados */
+.menu {
+    border-radius: 10px;
+}
+
+.menu a,
+.papel {
+    font-family: var(--font-sans);
+    letter-spacing: normal;
+    border-radius: var(--botao-raio);
+}
+
+.menu a.ativo,
+.menu a:hover {
+    box-shadow: none !important;
+}
+
+.sair {
+    font-family: var(--font-sans);
+    letter-spacing: normal;
+    border-radius: var(--botao-raio) !important;
+    box-shadow: none !important;
+}

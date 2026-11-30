@@ -765,3 +765,10 @@
 .btnCancelarAvaliacao + .btnEnviar {
     margin-left: 0;
 }
+
+/* Celular: raridade da insígnia legível */
+@media (max-width: 600px) {
+    .insigniaRaridade {
+        font-size: 0.72rem;
+    }
+}

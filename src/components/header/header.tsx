@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Menu } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import logo from '../imgs/novalogo.png'
 import { useRole } from '../../context/useRole'
 import BotaoTema from '../botaotema/botaotema'
@@ -77,15 +77,33 @@ export default function Header({ perfil, setPerfil }: HeaderProps) {
       <button
         className={styles.hamburguer}
         aria-label="Menu"
+        aria-expanded={menuA}
         onClick={() => setMenuA(!menuA)}>
-        <Menu size={24} strokeWidth={2.2} />
+        {menuA ? <X size={24} strokeWidth={2.2} /> : <Menu size={24} strokeWidth={2.2} />}
       </button>
 
       {menuA && (
-        <nav className={styles.menucel}>
+        <nav className={styles.menucel} aria-label="Menu">
+          {/* No celular, a escolha de perfil e o tema moram aqui (no topo não cabem) */}
+          <div className={styles.menucelPerfil} role="group" aria-label="Você quer">
+            <button
+              type="button"
+              className={perfil === 'free' ? styles.menucelAtivo : ''}
+              aria-pressed={perfil === 'free'}
+              onClick={() => { setPerfil('free'); setMenuA(false) }}>Seja Freelancer</button>
+            <button
+              type="button"
+              className={perfil === 'cont' ? styles.menucelAtivo : ''}
+              aria-pressed={perfil === 'cont'}
+              onClick={() => { setPerfil('cont'); setMenuA(false) }}>Seja Contratante</button>
+          </div>
           <a href="#como-funciona" onClick={() => setMenuA(false)}>Como Funciona</a>
           <a href="#diferenciais" onClick={() => setMenuA(false)}>Por que ContrateJá</a>
           <a href="#contato" onClick={() => setMenuA(false)}>Contato</a>
+          <div className={styles.menucelTema}>
+            <span>Tema</span>
+            <BotaoTema className={styles.tema} />
+          </div>
         </nav>
       )}
 
